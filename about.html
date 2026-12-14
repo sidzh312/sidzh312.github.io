@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Me</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS/mystyle_boostrap.css">
+</head>
+<!-- Page Layout -->
+<!-- Keeps the footer at the bottom of short pages -->
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Header -->
+    <header class="site-surface border-bottom">
+        <!-- Navigation -->
+        <!-- Links to every page, with a menu button on phones -->
+        <nav class="navbar navbar-expand-md py-3" aria-label="Main navigation">
+            <div class="container-fluid px-lg-5">
+                <!-- Brand Label -->
+                <!-- Links back to the home page -->
+                <a class="navbar-brand rounded-pill bg-primary text-white px-3 py-2 fw-bold fs-6"
+                    href="index.html" aria-label="Sid CV home page">SID <span class="fw-light">/ CV</span></a>
+
+                <!-- Menu Button -->
+                <!-- Only shows on phones and opens the page links -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#main-menu" aria-controls="main-menu"
+                    aria-expanded="false" aria-label="Show or hide the menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Page Links -->
+                <!-- The current page is bold and underlined -->
+                <div class="collapse navbar-collapse" id="main-menu">
+                    <ul class="navbar-nav ms-auto gap-2 text-nowrap text-end">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link active fw-semibold text-decoration-underline"
+                                href="about.html" aria-current="page">About Me</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+        <h1 class="mb-4">About Me</h1>
+        <!-- About Section -->
+        <div class="row g-5">
+            <div class="col-md-4">
+                <img class="img-fluid site-radius-lg site-shadow" src="Sources/sid-portrait.jpg" alt="Portrait of Sid Zhang" width="600" height="600">
+            </div>
+            <div class="col-md-8">
+                <section class="mb-5">
+                    <h2 class="h4">Personal Background</h2>
+                    <p class="site-justify">
+                        I'm Sid, a second-year master's student at McGill's School of Information
+                        Studies in Montreal. Before McGill, I completed a Bachelor of Science in
+                        Informatics at the University of Washington in 2024.
+                        My studies focus on data science and UI design. On the data side, I've
+                        taken courses in machine learning, data mining, data visualization and
+                        information retrieval. On the design side, I've studied information
+                        architecture, design methods, web system design and management and interactive
+                        data visualization.
+                    </p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <!-- Contact icons and a button to the Contact page -->
+    <footer class="mt-auto">
+        <!-- Social Links -->
+        <div class="site-surface border-top py-3">
+            <ul class="list-inline text-center mb-0">
+                <li class="list-inline-item">
+                    <a class="footer-icon" href="mailto:junhan.zhang@mail.mcgill.ca">
+                        <span class="bi bi-envelope" aria-hidden="true"></span>
+                        <span class="visually-hidden">Email me</span>
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="footer-icon" href="https://www.linkedin.com/in/sid-zhang-6aa80544b/">
+                        <span class="bi bi-linkedin" aria-hidden="true"></span>
+                        <span class="visually-hidden">My LinkedIn profile</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Copyright -->
+        <div class="site-footer text-center py-5">
+            <a class="btn rounded-pill text-uppercase px-4 mb-4" href="contact.html">Let's work!</a>
+            <p class="mb-0">&copy; Copyright 2026 Sid</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <!-- Makes the menu button open and close -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

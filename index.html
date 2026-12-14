@@ -1,1 +1,146 @@
-Hello world! 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="CSS/mystyle_boostrap.css">
+</head>
+<!-- Page Layout -->
+<!-- Keeps the footer at the bottom of short pages -->
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Header -->
+    <header class="site-surface border-bottom">
+        <!-- Navigation -->
+        <!-- Links to every page, with a menu button on phones -->
+        <nav class="navbar navbar-expand-md py-3" aria-label="Main navigation">
+            <div class="container-fluid px-lg-5">
+                <!-- Brand Label -->
+                <!-- Links back to the home page -->
+                <a class="navbar-brand rounded-pill bg-primary text-white px-3 py-2 fw-bold fs-6"
+                    href="index.html" aria-label="Sid CV home page">SID <span class="fw-light">/ CV</span></a>
+
+                <!-- Menu Button -->
+                <!-- Only shows on phones and opens the page links -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#main-menu" aria-controls="main-menu"
+                    aria-expanded="false" aria-label="Show or hide the menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Page Links -->
+                <!-- The current page is bold and underlined -->
+                <div class="collapse navbar-collapse" id="main-menu">
+                    <ul class="navbar-nav ms-auto gap-2 text-nowrap text-end">
+                        <li class="nav-item">
+                            <a class="nav-link active fw-semibold text-decoration-underline"
+                                href="index.html" aria-current="page">Home</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+                        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+
+        <!-- Intro -->
+        <!-- My photo, name and a short introduction -->
+        <section class="row align-items-center mb-5">
+            <div class="col-md-4 order-md-last text-center mb-4 mb-md-0">
+                <img class="img-fluid rounded-circle border border-4 border-white site-shadow"
+                    src="Sources/sid-portrait.jpg" alt="Portrait of Sid Zhang" width="260" height="260">
+            </div>
+            <div class="col-md-8">
+                <h1>Sid</h1>
+                <p class="lead text-muted">
+                    Hey there! I'm a master's student in Information Studies at McGill, interested in data science, UI design, and project management.
+                </p>
+                <a class="btn btn-primary me-2" href="about.html">About Me</a>
+                <a class="btn btn-outline-primary" href="contact.html">Contact</a>
+            </div>
+        </section>
+
+        <!-- Overview Cards -->
+        <!-- Three main content cards side by side -->
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <article class="card h-100 site-shadow">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Education</h2>
+                        <p class="card-text">
+                            My degrees, schools, graduation dates and relevant coursework.
+                        </p>
+                        <a class="btn btn-outline-primary" href="education.html">View Education</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-4 mb-4">
+                <article class="card h-100 site-shadow">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Skills</h2>
+                        <p class="card-text">
+                            The tools and skills I work with, and how confident I am in each.
+                        </p>
+                        <a class="btn btn-outline-primary" href="skills.html">View Skills</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-4 mb-4">
+                <article class="card h-100 site-shadow">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Projects</h2>
+                        <p class="card-text">
+                            Three projects, including my role, the work I did and the results.
+                        </p>
+                        <a class="btn btn-outline-primary" href="projects.html">View Projects</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <!-- Contact icons and a button to the Contact page -->
+    <footer class="mt-auto">
+        <!-- Social Links -->
+        <div class="site-surface border-top py-3">
+            <ul class="list-inline text-center mb-0">
+                <li class="list-inline-item">
+                    <a class="footer-icon" href="mailto:junhan.zhang@mail.mcgill.ca">
+                        <span class="bi bi-envelope" aria-hidden="true"></span>
+                        <span class="visually-hidden">Email me</span>
+                    </a>
+                </li>
+                <li class="list-inline-item">
+                    <a class="footer-icon" href="https://www.linkedin.com/in/sid-zhang-6aa80544b/">
+                        <span class="bi bi-linkedin" aria-hidden="true"></span>
+                        <span class="visually-hidden">My LinkedIn profile</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Copyright -->
+        <div class="site-footer text-center py-5">
+            <a class="btn rounded-pill text-uppercase px-4 mb-4" href="contact.html">Let's work!</a>
+            <p class="mb-0">&copy; Copyright 2026 Sid</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <!-- Makes the menu button open and close -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
